@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "qmd-product-os-marketplace",
+  "description": "QuickMD product-management plugin marketplace",
+  "owner": {
+    "name": "QuickMD Product Team"
+  },
+  "plugins": [
+    {
+      "name": "qmd-product-os",
+      "description": "QuickMD's product lifecycle automation. Eighteen skills for project intake, scoping, discovery, weekly status rollups, engineering and design handoff, launch comms and decisions, and post-launch retros.",
+      "author": {
+        "name": "QuickMD Product Team"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "QuickMD-LLC/qmd-product-os"
+      },
+      "homepage": "https://github.com/QuickMD-LLC/qmd-product-os"
+    }
+  ]
+}
